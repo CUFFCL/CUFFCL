@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="93" height="28" viewBox="0 0 93 28" role="img" aria-labelledby="t">
-<title id="t">pytest</title>
-<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<rect width="93" height="28" rx="4" fill="#0A9EDC"/><g transform="translate(10 7) scale(0.5833333333333334)"><path fill="#1f2328" d="M2.6152 0v.8867h3.8399V0zm5.0215 0v.8867h3.8418V0zm4.957 0v.8867h3.8418V0zm4.9356 0v.8867h3.8418V0zM2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356zm.168 2.8477V24H6.455V4.7422zm5.0214 0V20.543h3.8418V4.7422zm4.957 0V15.291h3.8497V4.7422zm4.9356 0v6.4941h3.8418V4.7422z"/></g><text x="31" y="18.2" textLength="51.3" lengthAdjust="spacing" style="font:700 10.5px Verdana, 'DejaVu Sans', Geneva, sans-serif;fill:#1f2328;letter-spacing:1.1px">PYTEST</text>
-</svg>

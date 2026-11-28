@@ -33,54 +33,18 @@
 <img src="assets/badges/electron.svg" alt="Electron" height="28">
 <img src="assets/badges/node-js.svg" alt="Node.js" height="28">
 <img src="assets/badges/fastapi.svg" alt="FastAPI" height="28">
-<img src="assets/badges/pydantic.svg" alt="Pydantic" height="28">
-<img src="assets/badges/sqlalchemy.svg" alt="SQLAlchemy" height="28">
-<img src="assets/badges/prisma.svg" alt="Prisma" height="28">
 <img src="assets/badges/tailwind-css.svg" alt="Tailwind CSS" height="28">
 <img src="assets/badges/paper-api.svg" alt="Paper API" height="28">
 <img src="assets/badges/pyside6.svg" alt="PySide6" height="28">
-<img src="assets/badges/ollama.svg" alt="Ollama" height="28">
-<img src="assets/badges/claude-api.svg" alt="Claude API" height="28">
 </p>
 
 <h2 align="center">Databases</h2>
 
 <p align="center">
 <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="28">
-<img src="assets/badges/pgvector.svg" alt="pgvector" height="28">
 <img src="assets/badges/sqlite.svg" alt="SQLite" height="28">
 <img src="assets/badges/mysql.svg" alt="MySQL" height="28">
 <img src="assets/badges/redis.svg" alt="Redis" height="28">
-<img src="assets/badges/valkey.svg" alt="Valkey" height="28">
-</p>
-
-<h2 align="center">Infrastructure</h2>
-
-<p align="center">
-<img src="assets/badges/docker.svg" alt="Docker" height="28">
-<img src="assets/badges/github-actions.svg" alt="GitHub Actions" height="28">
-<img src="assets/badges/linux-systemd.svg" alt="Linux / systemd" height="28">
-<img src="assets/badges/raspberry-pi.svg" alt="Raspberry Pi" height="28">
-<img src="assets/badges/tailscale.svg" alt="Tailscale" height="28">
-<img src="assets/badges/caddy.svg" alt="Caddy" height="28">
-<img src="assets/badges/nginx.svg" alt="Nginx" height="28">
-</p>
-
-<h2 align="center">Development tools</h2>
-
-<p align="center">
-<img src="assets/badges/git.svg" alt="Git" height="28">
-<img src="assets/badges/gradle.svg" alt="Gradle" height="28">
-<img src="assets/badges/maven.svg" alt="Maven" height="28">
-<img src="assets/badges/vite.svg" alt="Vite" height="28">
-<img src="assets/badges/vitest.svg" alt="Vitest" height="28">
-<img src="assets/badges/playwright.svg" alt="Playwright" height="28">
-<img src="assets/badges/pytest.svg" alt="pytest" height="28">
-<img src="assets/badges/junit-5.svg" alt="JUnit 5" height="28">
-<img src="assets/badges/ruff.svg" alt="Ruff" height="28">
-<img src="assets/badges/eslint.svg" alt="ESLint" height="28">
-<img src="assets/badges/blender.svg" alt="Blender" height="28">
-<img src="assets/badges/roblox-studio.svg" alt="Roblox Studio" height="28">
 </p>
 
 <h2 align="center">Statistics</h2>
