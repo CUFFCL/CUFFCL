@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="28" viewBox="0 0 79 28" role="img" aria-labelledby="t">
+<title id="t">Paper</title>
+<style>.l{font:600 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#3c4b5a}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="78" height="27" rx="7" fill="#f6f9fc" stroke="#dce4ec"/><rect x="11.7" y="7.7" width="12.6" height="12.6" rx="3" fill="none" stroke="#3b9ee8" stroke-width="1.4"/><text x="18" y="17.6" text-anchor="middle" style="font:700 8.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#3b9ee8">P</text><text class="l" x="33" y="18.4" textLength="34.3" lengthAdjust="spacing">Paper</text>
+</svg>

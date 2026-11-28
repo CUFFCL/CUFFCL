@@ -4,9 +4,11 @@ Writes aggregate numbers only to data/stats.json. Repository names of private
 repositories are never written to disk or printed to the log.
 
 Token resolution:
-  STATS_TOKEN   read-only token of the profile owner (full mode: private totals)
-  GITHUB_TOKEN  Actions token (public mode: calendar + public repos only)
-  `gh auth token` as a local fallback
+  GITHUB_TOKEN   Actions token -> public mode: contribution calendar and streaks.
+                 Private totals and languages keep their last value.
+  `gh auth token` when run locally by the profile owner -> full mode, which
+                 also refreshes the private totals and languages.
+No extra secret is used or needed.
 
 Every section is collected independently. A failed section keeps the last
 successful value from the previous data/stats.json.
@@ -41,9 +43,8 @@ def log(msg: str) -> None:
 
 
 def token() -> tuple[str, str]:
-    for name in ("STATS_TOKEN", "GITHUB_TOKEN"):
-        if os.environ.get(name):
-            return os.environ[name], name
+    if os.environ.get("GITHUB_TOKEN"):
+        return os.environ["GITHUB_TOKEN"], "GITHUB_TOKEN"
     try:
         out = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, check=True)
         return out.stdout.strip(), "gh"
@@ -194,21 +195,6 @@ def count_commits(full_name: str) -> int | None:
     return last if last is not None else len(body)
 
 
-def repo_lines(full_name: str) -> int | None:
-    for _ in range(5):
-        status, _, body = rest(f"/repos/{full_name}/stats/contributors")
-        if status == 202:
-            time.sleep(4)
-            continue
-        if status == 204:
-            return 0
-        if status != 200 or not isinstance(body, list):
-            return None
-        for entry in body:
-            if (entry.get("author") or {}).get("login", "").lower() == USER.lower():
-                return sum(w.get("a", 0) + w.get("d", 0) for w in entry.get("weeks", []))
-        return 0
-    return None
 
 
 def collect_private_totals(owned: list) -> tuple[dict, dict]:
@@ -217,8 +203,6 @@ def collect_private_totals(owned: list) -> tuple[dict, dict]:
     languages: dict[str, int] = {}
     commits = 0
     commit_repos = 0
-    lines_total = 0
-    lines_complete = True
     for repo in source:
         status, _, langs = rest(f"/repos/{repo['full_name']}/languages")
         if status != 200 or langs is None:
@@ -230,11 +214,6 @@ def collect_private_totals(owned: list) -> tuple[dict, dict]:
             raise RuntimeError("commit count failed")
         commits += n
         commit_repos += 1 if n > 0 else 0
-        loc = repo_lines(repo["full_name"])
-        if loc is None:
-            lines_complete = False
-        else:
-            lines_total += loc
     ext = graphql(
         "query($u:String!){ user(login:$u){"
         " repositoriesContributedTo(first:100, includeUserRepositories:false,"
@@ -256,36 +235,9 @@ def collect_private_totals(owned: list) -> tuple[dict, dict]:
         "stars": sum(r["stargazers_count"] for r in source),
         "forks": sum(r["forks_count"] for r in source),
     }
-    if lines_complete:
-        totals["lines_changed"] = lines_total
     return totals, languages
 
 
-def collect_featured() -> list:
-    repos = rest_all(f"/users/{USER}/repos?type=owner&sort=pushed")
-    excluded = {x.lower() for x in PROFILE.get("featured_exclude", [])}
-    out = []
-    now = dt.datetime.now(dt.timezone.utc)
-    for r in repos:
-        if r["private"] or r["fork"] or r["archived"] or r["name"].lower() in excluded:
-            continue
-        pushed = dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))
-        age_days = (now - pushed).days
-        score = r["stargazers_count"] * 6 + r["forks_count"] * 4 + max(0, 365 - age_days) / 30
-        score += 3 if r.get("description") else 0
-        score += min(r.get("size", 0), 20000) / 4000
-        out.append({
-            "name": r["name"],
-            "url": r["html_url"],
-            "description": r.get("description") or "",
-            "language": r.get("language") or "",
-            "stars": r["stargazers_count"],
-            "forks": r["forks_count"],
-            "pushed": r["pushed_at"][:10],
-            "score": round(score, 2),
-        })
-    out.sort(key=lambda x: -x["score"])
-    return out[:6]
 
 
 def private_names(owned: list) -> list[str]:
@@ -321,11 +273,8 @@ def main() -> int:
         if changed:
             data["sections"]["calendar"] = today
 
-    feat = run("featured", collect_featured)
-    if feat is not None:
-        if feat != data.get("featured"):
-            data["sections"]["featured"] = today
-        data["featured"] = feat
+    data.pop("featured", None)
+    data["sections"].pop("featured", None)
 
     guard: list[str] = []
     if full:
@@ -336,9 +285,6 @@ def main() -> int:
             if res:
                 totals, langs = res
                 old = data.get("totals", {})
-                if "lines_changed" not in totals and "lines_changed" in old:
-                    totals["lines_changed"] = old["lines_changed"]
-                    totals["lines_changed_stale"] = True
                 if totals != old:
                     data["sections"]["totals"] = today
                 if langs != data.get("languages"):
@@ -347,7 +293,7 @@ def main() -> int:
                 data["languages"] = langs
                 data["includes_private"] = True
     else:
-        log("public mode: private totals and languages kept from the last full run")
+        log("public mode: private totals and languages kept from the last local full run")
 
     if not ok_any:
         log("no section succeeded; data unchanged")

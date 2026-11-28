@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="30" viewBox="0 0 156 30" role="img" aria-labelledby="t">
-<title id="t">Game development</title>
-<style>.l{font:600 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#d5dee8}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".5" y=".5" width="155" height="29" rx="15" fill="#0f141b" stroke="#232c38"/><rect x="14" y="12" width="6" height="6" rx="1.5" fill="url(#d)" transform="rotate(45 17 15)"/><text class="l" x="30" y="19.5" textLength="112.4" lengthAdjust="spacing">Game development</text>
-</svg>

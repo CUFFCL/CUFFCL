@@ -2,8 +2,8 @@
  "calendar": {
   "created_year": 2026,
   "current_streak": 2,
-  "last_year_contributions": 932,
-  "lifetime_contributions": 932,
+  "last_year_contributions": 933,
+  "lifetime_contributions": 933,
   "longest_streak": 18,
   "weeks": [
    [
@@ -1593,23 +1593,11 @@
     ],
     [
      "2026-11-28",
-     9
+     10
     ]
    ]
   ]
  },
- "featured": [
-  {
-   "description": "Offline desktop app that converts PDF tables to Excel or CSV.",
-   "forks": 0,
-   "language": "Python",
-   "name": "pdf-data-converter",
-   "pushed": "2026-11-28",
-   "score": 21.24,
-   "stars": 1,
-   "url": "https://github.com/CUFFCL/pdf-data-converter"
-  }
- ],
  "includes_private": true,
  "languages": {
   "Batchfile": 4023,
@@ -1637,15 +1625,13 @@
  },
  "sections": {
   "calendar": "2026-11-28",
-  "featured": "2026-11-28",
   "languages": "2026-11-28",
   "totals": "2026-11-28"
  },
  "totals": {
-  "commits": 834,
+  "commits": 838,
   "forks": 0,
   "issues": 0,
-  "lines_changed": 891346,
   "pull_requests": 73,
   "pull_requests_merged": 68,
   "repos_contributed": 17,

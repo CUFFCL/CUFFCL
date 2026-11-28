@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="466" height="112" viewBox="0 0 466 112" role="img" aria-labelledby="t">
-<title id="t">CUFFCL wordmark</title>
-<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e0f6ff"/>
-<stop offset=".62" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<g transform="translate(20 20)" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="square"><path transform="translate(0 0)" d="M52 5H17L5 17V55L17 67H52"/><path transform="translate(74 0)" d="M5 0V55L17 67H39L51 55V0"/><path transform="translate(148 0)" d="M52 5H17L5 17V72M5 36H40"/><path transform="translate(222 0)" d="M52 5H17L5 17V72M5 36H40"/><path transform="translate(296 0)" d="M52 5H17L5 17V55L17 67H52"/><path transform="translate(370 0)" d="M5 0V67H52"/></g>
-</svg>
