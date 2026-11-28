@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="t">
+<title id="t">CUFFCL development activity</title>
+<style>
+.card{animation:in 1s cubic-bezier(.2,.75,.25,1) both 0s}
+.h{font:600 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#0284c7;letter-spacing:2.4px}
+.hr{font:500 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#626c77;letter-spacing:.6px}
+.v{font:600 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1f2328;letter-spacing:-.3px}
+.k{font:500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#626c77}
+.u{font:500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#626c77}
+.f{font:500 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#626c77}
+.n{font:600 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#3b4550}
+.p{font:500 12px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#626c77}
+.rise{animation:rise .8s cubic-bezier(.2,.75,.25,1) both}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.3s cubic-bezier(.2,.75,.25,1) both}
+@keyframes in{from{opacity:0;transform:translateX(-56px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g class="card">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0284c7" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#0284c7" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="479" height="299" rx="14" fill="url(#cbg)" stroke="#d0d7de"/>
+<rect x="40" y="0" width="400" height="1" fill="url(#edge)"/>
+<text class="h" x="24" y="38">DEVELOPMENT ACTIVITY</text>
+<text class="hr" x="456" y="38" text-anchor="end">since 2026</text>
+<g class="rise" style="animation-delay:0.35s"><text class="v" x="24" y="88">923<tspan class="u"></tspan></text><text class="k" x="24" y="108">Contributions</text></g><rect x="158" y="66" width="1" height="44" fill="#d0d7de" opacity=".7"/><g class="rise" style="animation-delay:0.41s"><text class="v" x="174" y="88">831<tspan class="u"></tspan></text><text class="k" x="174" y="108">Commits</text></g><rect x="308" y="66" width="1" height="44" fill="#d0d7de" opacity=".7"/><g class="rise" style="animation-delay:0.47s"><text class="v" x="324" y="88">70<tspan class="u"></tspan></text><text class="k" x="324" y="108">Pull requests</text></g><g class="rise" style="animation-delay:0.53s"><text class="v" x="24" y="152">16<tspan class="u"></tspan></text><text class="k" x="24" y="172">Repositories</text></g><rect x="158" y="130" width="1" height="44" fill="#d0d7de" opacity=".7"/><g class="rise" style="animation-delay:0.59s"><text class="v" x="174" y="152">1<tspan class="u"></tspan></text><text class="k" x="174" y="172">Stars earned</text></g><rect x="308" y="130" width="1" height="44" fill="#d0d7de" opacity=".7"/><g class="rise" style="animation-delay:0.65s"><text class="v" x="324" y="152">0<tspan class="u"></tspan></text><text class="k" x="324" y="172">Forks</text></g><g class="rise" style="animation-delay:0.71s"><text class="v" x="24" y="216">1<tspan class="u"> d</tspan></text><text class="k" x="24" y="236">Current streak</text></g><rect x="158" y="194" width="1" height="44" fill="#d0d7de" opacity=".7"/><g class="rise" style="animation-delay:0.77s"><text class="v" x="174" y="216">18<tspan class="u"> d</tspan></text><text class="k" x="174" y="236">Longest streak</text></g><rect x="308" y="194" width="1" height="44" fill="#d0d7de" opacity=".7"/><g class="rise" style="animation-delay:0.83s"><text class="v" x="324" y="216">≈ 886k<tspan class="u"></tspan></text><text class="k" x="324" y="236">Lines changed</text></g>
+<rect x="24" y="252" width="432" height="1" fill="#d0d7de"/>
+<text class="f" x="24" y="276">Includes private work as totals · ≈ estimated · updated 2026-11-28</text>
+</g>
+</svg>

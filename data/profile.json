@@ -1,0 +1,109 @@
+{
+  "user": "CUFFCL",
+  "tagline": "Building systems. Breaking limits.",
+  "roles": "software engineer · backend · autonomous agents · game infrastructure",
+  "stack": [
+    {
+      "id": "languages",
+      "title": "Languages",
+      "items": [
+        ["TypeScript", "typescript"],
+        ["Python", "python"],
+        ["Java", "openjdk"],
+        ["Luau", "luau"],
+        ["Go", "go"],
+        ["JavaScript", "javascript"],
+        ["Dart", "dart"],
+        ["Kotlin", "kotlin"],
+        ["Rust", "rust"],
+        ["SQL", null],
+        ["Bash", "gnubash"],
+        ["PowerShell", null],
+        ["HTML", "html5"],
+        ["CSS", "css"]
+      ]
+    },
+    {
+      "id": "frameworks",
+      "title": "Frameworks & libraries",
+      "items": [
+        ["React", "react"],
+        ["Next.js", "nextdotjs"],
+        ["Expo / React Native", "expo"],
+        ["Flutter", "flutter"],
+        ["Tauri", "tauri"],
+        ["Electron", "electron"],
+        ["Node.js", "nodedotjs"],
+        ["FastAPI", "fastapi"],
+        ["Pydantic", "pydantic"],
+        ["SQLAlchemy", "sqlalchemy"],
+        ["Prisma", "prisma"],
+        ["Tailwind CSS", "tailwindcss"],
+        ["Paper API", null],
+        ["JDA", "discord"],
+        ["PySide6", "qt"],
+        ["Ollama", "ollama"],
+        ["Claude API", "anthropic"]
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "items": [
+        ["PostgreSQL", "postgresql"],
+        ["pgvector", null],
+        ["SQLite", "sqlite"],
+        ["MySQL", "mysql"],
+        ["Redis", "redis"],
+        ["Valkey", null]
+      ]
+    },
+    {
+      "id": "infra",
+      "title": "Infrastructure & DevOps",
+      "items": [
+        ["Docker", "docker"],
+        ["GitHub Actions", "githubactions"],
+        ["Linux / systemd", "linux"],
+        ["Raspberry Pi", "raspberrypi"],
+        ["Tailscale", "tailscale"],
+        ["Caddy", "caddy"],
+        ["Nginx", "nginx"]
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Development tools",
+      "items": [
+        ["Git", "git"],
+        ["Gradle", "gradle"],
+        ["Maven", "apachemaven"],
+        ["Vite", "vite"],
+        ["Vitest", "vitest"],
+        ["Playwright", null],
+        ["pytest", "pytest"],
+        ["JUnit 5", "junit5"],
+        ["Ruff", "ruff"],
+        ["ESLint", "eslint"],
+        ["Blender", "blender"],
+        ["Roblox Studio", "robloxstudio"]
+      ]
+    }
+  ],
+  "focus": [
+    ["Software engineering", "maintainable systems, tested end to end"],
+    ["Backend systems", "APIs, workers, queues and data"],
+    ["AI & autonomous agents", "local models, tools, orchestration"],
+    ["Game development", "gameplay systems and tooling"],
+    ["Minecraft infrastructure", "Paper plugins and server systems"],
+    ["Automation", "scripts, pipelines, scheduled jobs"],
+    ["Cybersecurity", "least privilege, safe defaults"],
+    ["Cross-platform apps", "desktop, mobile and web"],
+    ["Self-hosted infrastructure", "Linux, containers, private networks"]
+  ],
+  "featured_overrides": {
+    "pdf-data-converter": "Offline desktop app that detects tables in PDF files and exports them as formatted Excel workbooks or CSV. Three scored detection strategies, multi-page table joining and background analysis. Nothing leaves the machine."
+  },
+  "featured_exclude": ["CUFFCL"],
+  "private_note": "Most of my work lives in private repositories: Minecraft server plugins, self-hosted agent platforms and cross-platform apps. Public releases will appear here as they ship."
+}
