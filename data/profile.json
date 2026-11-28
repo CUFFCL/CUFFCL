@@ -1,0 +1,49 @@
+{
+  "user": "CUFFCL",
+  "stack": [
+    {
+      "title": "Languages",
+      "items": [
+        ["TypeScript", "typescript"],
+        ["Python", "python"],
+        ["Java", "openjdk"],
+        ["Luau", "luau"],
+        ["Go", "go"],
+        ["JavaScript", "javascript"],
+        ["Dart", "dart"],
+        ["Kotlin", "kotlin"],
+        ["Rust", "rust"],
+        ["SQL", null, "336791"],
+        ["Bash", "gnubash"],
+        ["PowerShell", null, "5391FE"],
+        ["HTML", "html5"],
+        ["CSS", "css"]
+      ]
+    },
+    {
+      "title": "Frameworks",
+      "items": [
+        ["React", "react"],
+        ["Next.js", "nextdotjs"],
+        ["Expo / React Native", "expo"],
+        ["Flutter", "flutter"],
+        ["Tauri", "tauri"],
+        ["Electron", "electron"],
+        ["Node.js", "nodedotjs"],
+        ["FastAPI", "fastapi"],
+        ["Tailwind CSS", "tailwindcss"],
+        ["Paper API", null, "444444"],
+        ["PySide6", "qt"]
+      ]
+    },
+    {
+      "title": "Databases",
+      "items": [
+        ["PostgreSQL", "postgresql"],
+        ["SQLite", "sqlite"],
+        ["MySQL", "mysql"],
+        ["Redis", "redis"]
+      ]
+    }
+  ]
+}
