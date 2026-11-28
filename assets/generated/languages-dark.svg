@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="t">
+<title id="t">CUFFCL language distribution</title>
+<style>
+.card{animation:in 1s cubic-bezier(.2,.75,.25,1) both .22s}
+.h{font:600 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#7dd3fc;letter-spacing:2.4px}
+.hr{font:500 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#7b8898;letter-spacing:.6px}
+.v{font:600 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#e6edf3;letter-spacing:-.3px}
+.k{font:500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#7b8898}
+.u{font:500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#7b8898}
+.f{font:500 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#7b8898}
+.n{font:600 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#b3bfcc}
+.p{font:500 12px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#7b8898}
+.rise{animation:rise .8s cubic-bezier(.2,.75,.25,1) both}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.3s cubic-bezier(.2,.75,.25,1) both}
+@keyframes in{from{opacity:0;transform:translateX(56px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g class="card">
+<defs>
+  <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#111720"/><stop offset="1" stop-color="#0d1117"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#7dd3fc" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="479" height="299" rx="14" fill="url(#cbg)" stroke="#212934"/>
+<rect x="40" y="0" width="400" height="1" fill="url(#edge)"/>
+<text class="h" x="24" y="38">LANGUAGE DISTRIBUTION</text>
+<text class="hr" x="456" y="38" text-anchor="end">by code size</text>
+<defs><clipPath id="bar"><rect x="24" y="60" width="432" height="10" rx="5"/></clipPath></defs>
+<g clip-path="url(#bar)"><g class="grow" style="animation-delay:.3s"><rect x="24.00" y="60" width="154.12" height="10" fill="#3178c6"/><rect x="178.12" y="60" width="106.81" height="10" fill="#3572A5"/><rect x="284.94" y="60" width="93.64" height="10" fill="#b07219"/><rect x="378.58" y="60" width="37.10" height="10" fill="#00A2FF"/><rect x="415.69" y="60" width="13.69" height="10" fill="#00ADD8"/><rect x="429.37" y="60" width="9.35" height="10" fill="#f1e05a"/><rect x="438.72" y="60" width="5.08" height="10" fill="#00B4AB"/><rect x="443.80" y="60" width="12.20" height="10" fill="#7b8898"/></g></g>
+<g class="rise" style="animation-delay:0.40s"><circle cx="28" cy="108" r="4" fill="#3178c6"/><text class="n" x="40" y="112">TypeScript</text><text class="p" x="220" y="112" text-anchor="end">35.7%</text><rect x="24" y="121" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.55s" x="24" y="121" width="196.0" height="3" rx="1.5" fill="#3178c6"/></g><g class="rise" style="animation-delay:0.47s"><circle cx="28" cy="144" r="4" fill="#3572A5"/><text class="n" x="40" y="148">Python</text><text class="p" x="220" y="148" text-anchor="end">24.7%</text><rect x="24" y="157" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.62s" x="24" y="157" width="135.8" height="3" rx="1.5" fill="#3572A5"/></g><g class="rise" style="animation-delay:0.54s"><circle cx="28" cy="180" r="4" fill="#b07219"/><text class="n" x="40" y="184">Java</text><text class="p" x="220" y="184" text-anchor="end">21.7%</text><rect x="24" y="193" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.69s" x="24" y="193" width="119.1" height="3" rx="1.5" fill="#b07219"/></g><g class="rise" style="animation-delay:0.61s"><circle cx="28" cy="216" r="4" fill="#00A2FF"/><text class="n" x="40" y="220">Luau</text><text class="p" x="220" y="220" text-anchor="end">8.6%</text><rect x="24" y="229" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.76s" x="24" y="229" width="47.2" height="3" rx="1.5" fill="#00A2FF"/></g><g class="rise" style="animation-delay:0.68s"><circle cx="250" cy="108" r="4" fill="#00ADD8"/><text class="n" x="262" y="112">Go</text><text class="p" x="442" y="112" text-anchor="end">3.2%</text><rect x="246" y="121" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.83s" x="246" y="121" width="17.4" height="3" rx="1.5" fill="#00ADD8"/></g><g class="rise" style="animation-delay:0.75s"><circle cx="250" cy="144" r="4" fill="#f1e05a"/><text class="n" x="262" y="148">JavaScript</text><text class="p" x="442" y="148" text-anchor="end">2.2%</text><rect x="246" y="157" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.90s" x="246" y="157" width="11.9" height="3" rx="1.5" fill="#f1e05a"/></g><g class="rise" style="animation-delay:0.82s"><circle cx="250" cy="180" r="4" fill="#00B4AB"/><text class="n" x="262" y="184">Dart</text><text class="p" x="442" y="184" text-anchor="end">1.2%</text><rect x="246" y="193" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:0.97s" x="246" y="193" width="6.5" height="3" rx="1.5" fill="#00B4AB"/></g><g class="rise" style="animation-delay:0.89s"><circle cx="250" cy="216" r="4" fill="#7b8898"/><text class="n" x="262" y="220">Other</text><text class="p" x="442" y="220" text-anchor="end">2.8%</text><rect x="246" y="229" width="196" height="3" rx="1.5" fill="#212934" opacity=".8"/><rect class="grow" style="animation-delay:1.04s" x="246" y="229" width="15.5" height="3" rx="1.5" fill="#7b8898"/></g>
+<rect x="24" y="252" width="432" height="1" fill="#212934"/>
+<text class="f" x="24" y="276">GitHub Linguist bytes across 18 owned repositories · updated 2026-11-28</text>
+</g>
+</svg>

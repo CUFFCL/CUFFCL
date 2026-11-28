@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-labelledby="t">
+<title id="t">pdf-data-converter</title>
+<style>
+.n{font:600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1f2328}
+.d{font:400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#3b4550}
+.m{font:500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#626c77}
+.o{font:500 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#0284c7;letter-spacing:1px}
+.c{animation:in .9s cubic-bezier(.2,.75,.25,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g class="c">
+<rect x=".5" y=".5" width="479" height="167" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text class="o" x="24" y="32">CUFFCL /</text>
+<text class="n" x="87" y="33">pdf-data-converter</text>
+<text class="d" x="24" y="60">Offline desktop app that detects tables in PDF files and exports them as</text><text class="d" x="24" y="78">formatted Excel workbooks or CSV. Three scored detection strategies,</text><text class="d" x="24" y="96">multi-page table joining and background analysis. Nothing leaves the</text><text class="d" x="24" y="114">machine.</text>
+<circle cx="28" cy="142" r="4" fill="#3572A5"/><text class="m" x="38" y="146">Python</text><text class="m" x="92.11000000000001" y="146">1 star · 0 forks · updated 2026-09-30</text>
+</g>
+</svg>

@@ -1,0 +1,56 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/profile.json"
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
+
+permissions: {}
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+
+      - name: Collect statistics
+        env:
+          # Optional read-only token of the profile owner. Without it only the
+          # public sections refresh and private totals keep their last value.
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_GUARD_FILE: ${{ runner.temp }}/guard.txt
+        run: python3 scripts/collect.py
+
+      - name: Render assets
+        env:
+          PROFILE_GUARD_FILE: ${{ runner.temp }}/guard.txt
+        run: python3 scripts/render.py
+
+      - name: Commit when something changed
+        run: |
+          rm -f "${RUNNER_TEMP}/guard.txt"
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data assets README.md
+          git commit -m "Refresh profile statistics" --quiet
+          git push --quiet
