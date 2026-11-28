@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="28" viewBox="0 0 93 28" role="img" aria-labelledby="t">
+<title id="t">Vitest</title>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="93" height="28" rx="4" fill="#00FF74"/><g transform="translate(10 7) scale(0.5833333333333334)"><path fill="#1f2328" d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z"/></g><text x="31" y="18.2" textLength="51.3" lengthAdjust="spacing" style="font:700 10.5px Verdana, 'DejaVu Sans', Geneva, sans-serif;fill:#1f2328;letter-spacing:1.1px">VITEST</text>
+</svg>

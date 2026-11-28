@@ -197,12 +197,31 @@ def count_commits(full_name: str) -> int | None:
 
 
 
+def repo_lines(full_name: str) -> int | None:
+    for _ in range(5):
+        status, _, body = rest(f"/repos/{full_name}/stats/contributors")
+        if status == 202:
+            time.sleep(4)
+            continue
+        if status == 204:
+            return 0
+        if status != 200 or not isinstance(body, list):
+            return None
+        for entry in body:
+            if (entry.get("author") or {}).get("login", "").lower() == USER.lower():
+                return sum(w.get("a", 0) + w.get("d", 0) for w in entry.get("weeks", []))
+        return 0
+    return None
+
+
 def collect_private_totals(owned: list) -> tuple[dict, dict]:
     """Full-mode numbers. Returns (totals, languages)."""
     source = [r for r in owned if not r["fork"]]
     languages: dict[str, int] = {}
     commits = 0
     commit_repos = 0
+    lines_total = 0
+    lines_complete = True
     for repo in source:
         status, _, langs = rest(f"/repos/{repo['full_name']}/languages")
         if status != 200 or langs is None:
@@ -214,6 +233,11 @@ def collect_private_totals(owned: list) -> tuple[dict, dict]:
             raise RuntimeError("commit count failed")
         commits += n
         commit_repos += 1 if n > 0 else 0
+        loc = repo_lines(repo["full_name"])
+        if loc is None:
+            lines_complete = False
+        else:
+            lines_total += loc
     ext = graphql(
         "query($u:String!){ user(login:$u){"
         " repositoriesContributedTo(first:100, includeUserRepositories:false,"
@@ -235,6 +259,8 @@ def collect_private_totals(owned: list) -> tuple[dict, dict]:
         "stars": sum(r["stargazers_count"] for r in source),
         "forks": sum(r["forks_count"] for r in source),
     }
+    if lines_complete:
+        totals["lines_changed"] = lines_total
     return totals, languages
 
 
@@ -285,6 +311,8 @@ def main() -> int:
             if res:
                 totals, langs = res
                 old = data.get("totals", {})
+                if "lines_changed" not in totals and "lines_changed" in old:
+                    totals["lines_changed"] = old["lines_changed"]
                 if totals != old:
                     data["sections"]["totals"] = today
                 if langs != data.get("languages"):

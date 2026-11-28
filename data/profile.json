@@ -7,9 +7,17 @@
         ["TypeScript", "typescript"],
         ["Python", "python"],
         ["Java", "openjdk"],
+        ["Luau", "luau"],
         ["Go", "go"],
+        ["JavaScript", "javascript"],
+        ["Dart", "dart"],
         ["Kotlin", "kotlin"],
-        ["Luau", "luau"]
+        ["Rust", "rust"],
+        ["SQL", null, "336791"],
+        ["Bash", "gnubash"],
+        ["PowerShell", null, "5391FE"],
+        ["HTML", "html5"],
+        ["CSS", "css"]
       ]
     },
     {
@@ -17,25 +25,60 @@
       "items": [
         ["React", "react"],
         ["Next.js", "nextdotjs"],
-        ["React Native", "expo"],
+        ["Expo / React Native", "expo"],
         ["Flutter", "flutter"],
         ["Tauri", "tauri"],
+        ["Electron", "electron"],
+        ["Node.js", "nodedotjs"],
         ["FastAPI", "fastapi"],
-        ["Paper", null],
-        ["Ollama", "ollama"]
+        ["Pydantic", "pydantic"],
+        ["SQLAlchemy", "sqlalchemy"],
+        ["Prisma", "prisma"],
+        ["Tailwind CSS", "tailwindcss"],
+        ["Paper API", null, "444444"],
+        ["PySide6", "qt"],
+        ["Ollama", "ollama"],
+        ["Claude API", "anthropic"]
+      ]
+    },
+    {
+      "title": "Databases",
+      "items": [
+        ["PostgreSQL", "postgresql"],
+        ["pgvector", null, "336791"],
+        ["SQLite", "sqlite"],
+        ["MySQL", "mysql"],
+        ["Redis", "redis"],
+        ["Valkey", null, "6983FF"]
       ]
     },
     {
       "title": "Infrastructure",
       "items": [
-        ["PostgreSQL", "postgresql"],
-        ["Redis", "redis"],
-        ["SQLite", "sqlite"],
         ["Docker", "docker"],
-        ["Linux", "linux"],
         ["GitHub Actions", "githubactions"],
+        ["Linux / systemd", "linux"],
         ["Raspberry Pi", "raspberrypi"],
-        ["Tailscale", "tailscale"]
+        ["Tailscale", "tailscale"],
+        ["Caddy", "caddy"],
+        ["Nginx", "nginx"]
+      ]
+    },
+    {
+      "title": "Development tools",
+      "items": [
+        ["Git", "git"],
+        ["Gradle", "gradle"],
+        ["Maven", "apachemaven"],
+        ["Vite", "vite"],
+        ["Vitest", "vitest"],
+        ["Playwright", null, "2EAD33"],
+        ["pytest", "pytest"],
+        ["JUnit 5", "junit5"],
+        ["Ruff", "ruff"],
+        ["ESLint", "eslint"],
+        ["Blender", "blender"],
+        ["Roblox Studio", "robloxstudio"]
       ]
     }
   ]

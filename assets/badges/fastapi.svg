@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="28" viewBox="0 0 102 28" role="img" aria-labelledby="t">
+<title id="t">FastAPI</title>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="102" height="28" rx="4" fill="#009688"/><g transform="translate(10 7) scale(0.5833333333333334)"><path fill="#1f2328" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></g><text x="31" y="18.2" textLength="60.1" lengthAdjust="spacing" style="font:700 10.5px Verdana, 'DejaVu Sans', Geneva, sans-serif;fill:#1f2328;letter-spacing:1.1px">FASTAPI</text>
+</svg>

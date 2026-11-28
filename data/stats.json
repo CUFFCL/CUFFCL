@@ -1559,11 +1559,11 @@
     ],
     [
      "2026-11-20",
-     6
+     5
     ],
     [
      "2026-11-21",
-     13
+     14
     ]
    ],
    [
@@ -1618,7 +1618,7 @@
   "NSIS": 1579,
   "PLpgSQL": 3065,
   "PowerShell": 44513,
-  "Python": 5145011,
+  "Python": 5128452,
   "Rust": 66027,
   "Shell": 64316,
   "TypeScript": 7353184
@@ -1629,11 +1629,12 @@
   "totals": "2026-11-28"
  },
  "totals": {
-  "commits": 838,
+  "commits": 857,
   "forks": 0,
   "issues": 0,
-  "pull_requests": 73,
-  "pull_requests_merged": 68,
+  "lines_changed": 894336,
+  "pull_requests": 79,
+  "pull_requests_merged": 74,
   "repos_contributed": 17,
   "repos_owned": 18,
   "stars": 1
