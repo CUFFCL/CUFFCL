@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="261" height="28" viewBox="0 0 261 28" role="img" aria-labelledby="t">
-<title id="t">Activity</title>
-<style>.s{font:600 12px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#3b4550;letter-spacing:2.2px}.i{fill:#0284c7}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></linearGradient></defs><rect class="i" x="0" y="11" width="6" height="6" rx="1"/><text class="s" x="18" y="18.5">01  /  ACTIVITY</text><rect x="171" y="13.5" width="88" height="1" fill="url(#ln)"/>
-</svg>
