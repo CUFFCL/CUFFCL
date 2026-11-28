@@ -2,8 +2,8 @@
  "calendar": {
   "created_year": 2026,
   "current_streak": 2,
-  "last_year_contributions": 933,
-  "lifetime_contributions": 933,
+  "last_year_contributions": 937,
+  "lifetime_contributions": 937,
   "longest_streak": 18,
   "weeks": [
    [
@@ -1559,11 +1559,11 @@
     ],
     [
      "2026-11-20",
-     5
+     6
     ],
     [
      "2026-11-21",
-     14
+     13
     ]
    ],
    [
@@ -1593,7 +1593,7 @@
     ],
     [
      "2026-11-28",
-     10
+     14
     ]
    ]
   ]
