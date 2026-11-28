@@ -327,7 +327,7 @@ def contributions(t: dict) -> str:
 .m{{font:500 11px {SANS};fill:{t['muted']}}}
 .c{{animation:pop .9s {EASE} both;transform-box:fill-box;transform-origin:center}}
 .wave{{animation:wave 9s cubic-bezier(.45,0,.55,1) infinite 2.4s}}
-@keyframes pop{{from{{opacity:0;transform:scale(.4)}}}}
+@keyframes pop{{from{{opacity:.35;transform:scale(.55)}}}}
 @keyframes wave{{0%{{transform:translateX(-200px)}}60%,100%{{transform:translateX({W + 100}px)}}}}
 """
     body = f"""
