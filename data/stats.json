@@ -2,8 +2,8 @@
  "calendar": {
   "created_year": 2026,
   "current_streak": 2,
-  "last_year_contributions": 926,
-  "lifetime_contributions": 926,
+  "last_year_contributions": 932,
+  "lifetime_contributions": 932,
   "longest_streak": 18,
   "weeks": [
    [
@@ -1559,11 +1559,11 @@
     ],
     [
      "2026-11-20",
-     6
+     5
     ],
     [
      "2026-11-21",
-     13
+     14
     ]
    ],
    [
@@ -1593,7 +1593,7 @@
     ],
     [
      "2026-11-28",
-     3
+     9
     ]
    ]
   ]
@@ -1604,8 +1604,8 @@
    "forks": 0,
    "language": "Python",
    "name": "pdf-data-converter",
-   "pushed": "2026-09-30",
-   "score": 19.27,
+   "pushed": "2026-11-28",
+   "score": 21.24,
    "stars": 1,
    "url": "https://github.com/CUFFCL/pdf-data-converter"
   }
@@ -1630,7 +1630,7 @@
   "NSIS": 1579,
   "PLpgSQL": 3065,
   "PowerShell": 44513,
-  "Python": 5096104,
+  "Python": 5145011,
   "Rust": 66027,
   "Shell": 64316,
   "TypeScript": 7353184
@@ -1642,13 +1642,13 @@
   "totals": "2026-11-28"
  },
  "totals": {
-  "commits": 831,
+  "commits": 834,
   "forks": 0,
   "issues": 0,
-  "lines_changed": 885889,
-  "pull_requests": 70,
-  "pull_requests_merged": 65,
-  "repos_contributed": 16,
+  "lines_changed": 891346,
+  "pull_requests": 73,
+  "pull_requests_merged": 68,
+  "repos_contributed": 17,
   "repos_owned": 18,
   "stars": 1
  },
